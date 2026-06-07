@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-46609022-1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'UA-46609022-1');
+    </script>
+    <meta charset="utf-8">
+    <title>Huntington Digital Lobby</title>
+    <link rel="stylesheet" href="../style.css?v=1">
+    <link rel="stylesheet" href="../workStyle.css?v=1">
+    <link rel="shortcut icon" href="../images/favicon.png">
+    <link href="https://fonts.googleapis.com/css?family=Barlow:200,400,600,700&display=swap" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-1.8.2.min.js" integrity="sha256-9VTS8JJyxvcUR+v+RTLTsd0ZWbzmafmlzMmeZO9RFyk=" crossorigin="anonymous"></script>
+    <script type="text/javascript">
+            $(document).ready(function() {
+                $('body').css('display', 'none');
+                $('body').fadeIn(750);
+
+                $('.link').click(function() {
+                    event.preventDefault();
+                    newLocation = this.href;
+
+                    $('body').fadeOut(1000, newpage);
+                });
+                function newpage() {
+                    window.location = newLocation;
+                }
+                $("a").on('click', function(event) {
+                    if (this.hash !== "") {
+                        event.preventDefault();
+
+                        var hash = this.hash;
+
+                        $('html, body').animate({
+                            scrollTop: $(hash).offset().top
+                        }, 650, function(){
+                            window.location.hash = hash;
+                        });
+                    }
+                });
+                $(function() {
+                    var header = $("header");
+
+                    $(window).scroll(function() {    
+                        var scroll = $(window).scrollTop();
+                        if (scroll >= 50) {
+                            header.addClass("scrolled");
+                        } else {
+                            header.removeClass("scrolled");
+                        }
+                    }); 
+                });
+            });
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+</head>
+
+<body class="workPage">
+    <header>
+        <nav>
+            <a class="logo" href="home.html"></a>
+            <ul id="homeNav">
+                <li class="navItem"><a class="navLink" href="../private/hnb_messaging.html">Next</a></li>
+                <li class="navItem"><a class="navLink" href="../private/swcc.html">Previous</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="wrapper">
+
+        <section id="lobbyoverview" class="workBanner main">
+        </section>
+
+        <section class="overview main">
+            <div class="flex_2col">
+                <div class="flex_2col_main">
+                    <h1>Huntington Digital Lobby</h1>
+                    <h2>Building a groundbreaking onboarding journey for Huntington prospects.</h2>
+                    <p>In my time working at Huntington National Bank, I was fully dedicated to the conception and launch of a new to bank application that supports the sales and onboarding of business and commercial customers, including prospective customers, to the bank. The name for this project would come to be known as the "Digital Lobby", and would grow to be one of the largest initiatives at the bank in my time there.</p>
+                    <p>As the lead interaction designer for the project, I was responsible for collaborating across multiple areas of the business, between product partners, process SMEs, architecture, and various technical teams, to design viable solutions that would meet the needs of the business, its customers, and the colleagues that support them. Here's how I did it.</p>
+                </div>
+                <div class="flex_2col_side">
+                    <h4>Role</h4>
+                    <p>UX & Interaction Design Lead</p>
+                    <h4>Timeframe</h4>
+                    <p>Mar 2021 - Feb 2025</p>
+                    <h4>Responsibilities</h4>
+                    <ul>
+                        <li>Competitive Analysis</li>
+                        <li>Use Cases & Scenarios</li>
+                        <li>Information Architecture</li>
+                        <li>User Flows</li>
+                        <li>Wireframing & Prototyping</li>
+                        <li>Cross-functional Collaboration</li>
+                        <li>Moderated & Unmoderated User Research</li>
+                        <li>Specification Documentation</li>
+                    </ul>
+                    <h4>Tools</h4>
+                    <ul>
+                        <li>Adobe XD</li>
+                        <li>Figma</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="workItem altBackground">
+            <div class="main">
+                <h2 align="center">Understanding the Problem</h2>
+                <p>A need was identified in the commercial and business banking areas of the bank to create a more seamless and efficient onboarding process for prospective customers to open and action on their accounts. The process at the time was filled with pain points around miscommunmications, duplicate document requests, and an overall lack of clarity.</p>
+                <p>Prior to me joining the project, a strategy was developed to create a secure portal for prospective and active customers alike to interact with their Huntington team over key moments of their journey. Once I came aboard, we immediately started into delivering solutions based on this vision.</p>
+                <p class="workLabel center">A view of the journey work done by our research team</p>
+                <a href="../images/lobby/journey.png"><img class="workImage" src="../images/lobby/journey.png" alt="Screenshot of the journey map created for the project" /></a>
+                <p class="workLabel center">An early video of the concept created by the firm BCG</p>
+                <a href="../images/lobby/bcg.png"><img class="workImage" src="../images/lobby/bcg.png" alt="Screenshot of the concept application" /></a>
+            </div>
+        </section>
+
+        <section class="workItem">
+            <div class="main">
+                <h2 align="center">Enrollment & Login</h2>
+                <p>The first challenge to solve was how to get users into the application. Working across various technical and regulatory teams, I developed flows and wireframes that fit our authentication standards at the bank and allowed for prospective customers to create an online account for the first time in a Huntington ecosystem.</p>
+                <p class="workLabel center">An example of flows I created for enrollment and login</p>
+                <a href="../images/lobby/login1.png"><img class="workImage" src="../images/lobby/login1.png" alt="Screenshot of the flows created for login and enrollment" /></a>
+                <p class="workLabel center">An example of the final wireframes delivered</p>
+                <a href="../images/lobby/login2.png"><img class="workImage" src="../images/lobby/login2.png" alt="Screenshot of a wireframe delivered for the project" /></a>
+            </div>
+        </section>
+
+        <section class="workItem altBackground">
+            <div class="main">
+                <h2 align="center">Document Collection</h2>
+                <p>Once the user was in the application, how would they interact with it? The initial use case for this portal revolved around document collection, but was set to evolve over time with new needs from various areas of the bank, so the solution needed to be generic and flexible.</p>
+                <p>After some initial competitive analysis and exploration on document collection models, we decided to test two different concepts with users. What we found and went forward with was an approach we called the "To-Do prototype", where a user would interact and go through various "tasks" assigned to them, leading to a flow of whatever is needed.</p>
+                <p class="workLabel center">An early flow and concept for document collection</p>
+                <a href="../images/lobby/docs1.png"><img class="workImage" src="../images/lobby/docs1.png" alt="Early document collection concept" /></a>
+                <p class="workLabel center">Results from our usability study on two concepts</p>
+                <a href="../images/lobby/docs3.png"><img class="workImage" src="../images/lobby/docs3.png" alt="Screenshot of results from usability study" /></a>
+                <p class="workLabel center">A view of the final interface and specifications on interactions</p>
+                <a href="../images/lobby/docs4.png"><img class="workImage" src="../images/lobby/docs4.png" alt="Screenshot of the final interface and deliverable" /></a>
+            </div>
+        </section>
+
+        <section class="workItem">
+            <div class="main">
+                <h2 align="center">Onboarding Tasks</h2>
+                <p>With our interface defined, it was then time to create the flows and interactions for the initial set of tasks.</p>
+                <p>Our first area to concentrate on was the regulatory onboarding journey, where prospective customers would submit documents, fill out forms, and sign agreements. We created a set of task flows following a templated approach for document uploading, as well as developed the needed forms and esignature capabilities.</p>
+                <p class="workLabel center">A view of the regulatory onboarding workflow and it's needed tasks</p>
+                <a href="../images/lobby/onboard1.png"><img class="workImage" src="../images/lobby/onboard1.png" alt="Screenshot of a diagram explaining the regulatory process" /></a>
+                <p class="workLabel center">Part of the templated document upload workflow created</p>
+                <a href="../images/lobby/onboard2.png"><img class="workImage" src="../images/lobby/onboard2.png" alt="Screenshot of the wireframes for the document upload flow" /></a>
+                <p class="workLabel center">A wireframe example of a form created for the workflow</p>
+                <a href="../images/lobby/onboard3.png"><img class="workImage" src="../images/lobby/onboard3.png" alt="Screenshot of the wireframes for the form task" /></a>
+            </div>
+        </section>
+
+        <section class="workItem altBackground">
+            <div class="main">
+                <h2 align="center">Enter Lending</h2>
+                <p>Once we defined and created the tasks for the onboarding journey, the project then expanded to include tasks needed for originating various loan and lending products.</p>
+                <p>This expansion included new resources on my UX project team, as well as new external partners to collaborate with. With this increase in personnel, so to did our expectations increase for both the speed and quality of our deliverables.</p>
+                <p>With the flexibility of my initial solution, the tasks for lending specific needs were able to fit into the existing model, with minor updates such as new filters and permission settings for different user roles.</p>
+                <p class="workLabel center">The updated "Tasks" interface following lending changes</p>
+                <a href="../images/lobby/lending2.png"><img class="workImage" src="../images/lobby/lending2.png" alt="Screenshot of the wireframe for the updated tasks page" /></a>
+            </div>
+        </section>
+
+        <section class="workItem">
+            <div class="main">
+                <h2 align="center">Notifications</h2>
+                <p>Following the addition of lending tasks, the business desired a more clear and upfront system of notifying the user of changes and updates happening within their lobby application. The feature, aptly named "In-App Notifications", was passed off to me to help design an optimal experience for what the business desired.</p>
+                <p>We explored various options for implementing notifications, but ultimately landed on a solution we called the "popover" panel, which displayed any unread updates related to the user's account.</p>
+                <p class="workLabel center">A matrix of the different notification types possible for our first implementation</p>
+                <a href="../images/lobby/notifications1.png"><img class="workImage" src="../images/lobby/notifications1.png" alt="Screenshot of notification matrix" /></a>
+                <p class="workLabel center">A view of the final experience designed</p>
+                <a href="../images/lobby/notifications2.png"><img class="workImage" src="../images/lobby/notifications2.png" alt="Screenshot of the notifications popover" /></a>
+            </div>
+        </section>
+
+        <section class="workItem altBackground">
+            <div class="main">
+                <h2 align="center">Reassigning & Archived Tasks</h2>
+                <p>To increase user control and freedom with their application, the next update would feature the ability for customers to reassign tasks to other contacts, as well as the ability to archive certain tasks to a less active area of the lobby. I lead the design efforts for both of these enhancements.</p>
+                <p class="workLabel center">A view of early flows for reassignment</p>
+                <a href="../images/lobby/reassign1.png"><img class="workImage" src="../images/lobby/reassign1.png" alt="Screenshot of a flow for reassignment" /></a>
+                <p class="workLabel center">A wireframe deliverable for the reassignment feature</p>
+                <a href="../images/lobby/reassign2.png"><img class="workImage" src="../images/lobby/reassign2.png" alt="Screenshot of a deliverable from the reassignment wireframes" /></a>
+            </div>
+        </section>
+
+        <section class="workItem">
+            <div class="main">
+                <h2 align="center">Messaging</h2>
+                <p>As part of my final work on this project, I would lead design efforts on adding a messaging feature into the lobby application. This would help reduce existing reliance on less secure communication methods, such as email or phone messaging.</p>
+                <p>To view a comprehensive case study of this feature, and to go more indepth on my process, <a href="../private/hnb_messaging.html">click here.</a></p>
+                <p class="workLabel center">Click to view the In-App Messaging case study</p>
+                <a href="../private/hnb_messaging.html"><img class="workImage" src="../images/lobby/messaging.png" alt="Screenshot of the final messaging experience" /></a>
+            </div>
+        </section>
+
+        <section class="workItem altBackground">
+            <div class="main">
+                <h2 align="center">Impact & Status</h2>
+                <p>The Huntington Digital Lobby officially launched as a pilot product in July 2022, starting off with just five users. By the end of 2024, the Lobby had grown to have over <em>1700 users</em>, including <em>10,000+ logins</em> and over <em>7500 tasks submitted</em> across various company profiles.</p>
+                <p>As of February 2025, I am no longer with Huntington, but the project was left in capable hands going forward. I'm very grateful to have had the opportunity to impact such a key piece of Huntington's digital strategy, and am eager to hear how the application continues to evolve!</p>
+            </div>
+        </section>
+
+        <div class="altBackground">
+            <ul id="bottomNav">
+                <li class="bottomNavItem"><a class="navLink" href="../private/hnb_messaging.html">Next</a></li>
+                <li class="bottomNavItem"><a class="navLink" href="../private/swcc.html">Previous</a></li>
+            </ul>
+        </div>
+
+        <div class="push altBackground"></div>
+
+    </div>
+
+    <footer>
+        <div class="foot-wrap">
+            <small>&copy; 2025 Kevin Mihalich. All rights reserved.</small>
+        </div>
+    </footer>
+
+</body>
+</html>

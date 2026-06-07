@@ -1,0 +1,144 @@
+	<!DOCTYPE html>
+	<html>
+
+	<head>
+		<script async src="https://www.googletagmanager.com/gtag/js?id=UA-46609022-1"></script>
+		<script>
+  			window.dataLayer = window.dataLayer || [];
+  			function gtag(){dataLayer.push(arguments);}
+  			gtag('js', new Date());
+
+  			gtag('config', 'UA-46609022-1');
+		</script>
+
+		<meta charset="utf-8">
+		<title>Kevin Mihalich - UX Designer in Cleveland, OH</title>
+		<link rel="stylesheet" href="../style.css">
+		<link rel="shortcut icon" href="../images/favicon.png">
+		<link href="https://fonts.googleapis.com/css?family=Barlow:200,400,600,700&display=swap" rel="stylesheet">
+		<script src="https://code.jquery.com/jquery-1.8.2.min.js" integrity="sha256-9VTS8JJyxvcUR+v+RTLTsd0ZWbzmafmlzMmeZO9RFyk=" crossorigin="anonymous"></script>
+		<script type="text/javascript">
+			$(document).ready(function() {
+				$('body').css('display', 'none');
+				$('body').fadeIn(750);
+
+				$('.link').click(function() {
+					event.preventDefault();
+					newLocation = this.href;
+
+					$('body').fadeOut(1000, newpage);
+				});
+				function newpage() {
+					window.location = newLocation;
+				}
+				$("a").on('click', function(event) {
+    				if (this.hash !== "") {
+      					event.preventDefault();
+
+      					var hash = this.hash;
+
+      					$('html, body').animate({
+        					scrollTop: $(hash).offset().top
+      					}, 650, function(){
+        					window.location.hash = hash;
+      					});
+    				}
+  				});
+			});
+			$(function() {
+				var header = $("header");
+
+				$(window).scroll(function() {    
+					var scroll = $(window).scrollTop();
+					if (scroll >= 50) {
+						header.addClass("scrolled");
+					} else {
+						header.removeClass("scrolled");
+					}
+				});	
+			});
+		</script>
+		<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+	</head>
+
+	<body id="top">
+		<header>
+			<nav>
+				<a class="logo" aria-label="Back to top of page" href="#top"></a>
+				<ul id="homeNav">
+					<li class="navItem"><a class="navLink" href="../index.html">Back to Main Site</a></li>
+				</ul>
+			</nav>
+		</header>
+		<div id="wrapper">
+			<section id="work" class="page">
+				<div class="main">
+					<div id="intro">
+						<em><h1>Thanks for your interest in working with me!</h1></em>
+						<br>
+						<h2 id="myWork">Below are nonpublic details on projects that I've lead and contributed to in my career. Let's keep these between us.</h2>
+					</div>
+					<div class="grid-wrapper">
+						<ul class="grid">
+							<li class="grid-item">
+								<a href="hnb_lobby.html">
+									<div class="grid-content">
+										<h2><em>Huntington Digital Lobby:</em> Building a groundbreaking onboarding journey for Huntington prospects.</h2>
+										<p>UX & Interaction Design Lead</p>
+										<h5>2021 - 2025</h5>
+									</div>
+									<div class="grid-img">
+										<img src="../images/tile_lobby.jpg">
+									</div>
+								</a>
+							</li>
+							<li class="grid-item">
+								<a href="hnb_messaging.html">
+									<div class="grid-content">
+										<h2><em>Huntington In-App Messaging:</em> Creating a streamlined communications channel for customers and colleagues.</h2>
+										<p>UX & Interaction Design Lead</p>
+										<h5>2024 - 2025</h5>
+									</div>
+									<div class="grid-img">
+										<img src="../images/tile_messaging.jpg">
+									</div>
+								</a>
+							</li>
+							<li class="grid-item">
+								<a href="swcc.html">
+									<div class="grid-content">
+										<h2><em>Sherwin-Williams Collision Core:</em> Defining strategy and design for the future of automotive collision repair apps.</h2>
+										<p>UX Designer</p>
+										<h5>2019 - 2020</h5>
+									</div>
+									<div class="grid-img">
+										<img src="../images/tile_swcc.jpg">
+									</div>		
+								</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</section>
+			<section id="contact" class="page">
+				<div class="main center">
+					<h1 class="hero">Get In Touch</h1>
+					<h2>Whether for work inquiries or just to connect, I'd love to hear from you.</h2>
+					<a class="contact-button" aria-label="Send me an email" href="mailto:kmihalich+portfolio@gmail.com">kmihalich@gmail.com</a>
+					<p>You can also find me on the following social networks:</p>
+					<div id="social">
+						<a id="linkedin" class="icon" aria-label="LinkedIn" href="https://www.linkedin.com/in/kevinmihalich" target="_blank"></a>
+						<a id="instagram" class="icon" aria-label="Instagram" href="https://www.instagram.com/kmickalick/" target="_blank"></a>
+					</div>
+				</div>
+			</section>
+			<footer>
+				<div class="foot-wrap">
+					<p><small>&copy; 2025 Kevin Mihalich.<br>This site was designed and built by myself, with inspiration from the many beautiful portfolios across the web.<br>All rights reserved.</small></p>
+				</div>
+			</footer>
+		</div>
+		
+	</body>
+
+	</html>
